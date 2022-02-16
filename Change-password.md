@@ -1,1 +1,1 @@
-test1
+To change your password unlock your folder and select change password to open the code. Change the variable "current password" on the 2nd line. It should look like this: `set currentpass=yourpassword`
